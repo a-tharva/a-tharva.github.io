@@ -2,56 +2,41 @@
 <html lang="en">
 
 <head>
-    <title>atharva bhandvalkar</title>
+    <title>Portfolio | atharva bhandvalkar</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="css/index.css">
-    <link rel="stylesheet" href="css/info.css">
+    <link rel="stylesheet" href="css/front.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+    <!-- Head: Inter via Google Fonts (quick start) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script defer src="js/index.js"></script>
 </head>
 
 <body>
-    <div class="page">
-        <div class="background"></div>
-        <div class="main-page">
+  <div class="container">
+    <!-- Sidebar -->
+    <nav class="sidebar">
+    <!-- <div class="logo">AB</div> -->
+     <a href="/" class="brand" aria-label="Atharva Bhandvalkar">
+        <svg xmlns="http://www.w3.org/2000/svg" width="96.494140625px" height="69.296875px" viewBox="-20 -49.296875 96.494140625 69.296875">
+        <path d="M19.38 0L29.93 0Q29.93-1.07 29.15-1.22L29.15-1.22Q28.91-1.27 28.66-1.27L28.66-1.27L27.00-1.27L15.82-29.30L14.01-29.30L3.08-1.27L0-1.27L0 0L8.69 0Q8.69-1.07 7.91-1.22L7.91-1.22Q7.67-1.27 7.42-1.27L7.42-1.27L5.03-1.27L8.69-10.74L18.90-10.74L22.56-1.27L19.38-1.27L19.38 0ZM13.77-23.97L18.36-12.16L9.23-12.16L13.77-23.97ZM54.64-22.66L54.64-22.66Q54.64-26.37 51.12-28.17L51.12-28.17Q48.83-29.30 45.61-29.30L45.61-29.30L31.88-29.30L31.88-28.03L35.79-28.03L35.79-1.27L31.88-1.27L31.88 0L45.75 0Q52.05 0 54.98-4.00L54.98-4.00Q56.49-6.10 56.49-8.59L56.49-8.59Q56.49-12.50 53.03-14.65L53.03-14.65Q51.42-15.58 49.32-15.97L49.32-15.97Q52.83-17.29 54.15-20.41L54.15-20.41Q54.64-21.58 54.64-22.66ZM39.99-28.03L44.43-28.03Q49.46-28.03 50.15-23.58L50.15-23.58Q50.24-22.95 50.24-22.27L50.24-22.27Q50.24-19.09 47.75-17.48L47.75-17.48Q46.29-16.55 44.34-16.55L44.34-16.55L39.99-16.55L39.99-28.03ZM39.99-15.23L45.26-15.23Q49.71-15.23 51.22-11.47L51.22-11.47Q51.81-10.11 51.81-8.50L51.81-8.50Q51.81-4.74 49.37-2.64L49.37-2.64Q47.75-1.27 45.51-1.27L45.51-1.27L39.99-1.27L39.99-15.23Z" fill="currentColor"/>
+        </svg>
+    </a>
 
-            <div class="social-links">
-                <div class="row">
-                    <div class="column"><a href="https://a-tharva.github.io/portfolio/" target="_blank"
-                            rel="noopener noreferrer">Portfolio</a></div>
-                    <div class="column"><a href="https://github.com/a-tharva" target="_blank"
-                            rel="noopener noreferrer">Github</a></div>
-                    <div class="column"><a
-                            href="https://drive.google.com/file/d/1N2ySechuPAnGq2-LfC8cP2v8U5aZSuO5/view?usp=sharing"
-                            target="_blank" rel="noopener noreferrer">Resume</a></div>
-                    <div class="column"><a href="https://www.linkedin.com/in/atharva-bhandvalkar-508a2621b"
-                            target="_blank" rel="noopener noreferrer">Linkedin</a></div>
-                </div>
-            </div>
+    <ul>
+        <li data-section="home" class="active">home</li>
+        <li data-section="about">about</li>
+        <li data-section="projects">projects</li>
+        <li><a href="https://drive.google.com/file/d/1JMOx7BV0Pel5lZTG3Z1bG6DO8J4JiXjW/view?usp=drive_link" target="_blank">resume</a></li>
+        <li><a href="https://www.linkedin.com/in/atharva-bhandvalkar" target="_blank">linkedIn</a></li>
+    </ul>
+</nav>
 
-            <div class="profile-img"></div>
-
-            <div class="info-para" id="about">
-                <p>Welcome! <br>to Atharva Bhandvalkar's portfolio.<br>Resume: <a
-                        href="https://drive.google.com/file/d/1N2ySechuPAnGq2-LfC8cP2v8U5aZSuO5/view?usp=sharing"
-                        target="_blank" style="text-decoration: none; color: white;">Resume.link()</a><br>Github: <a
-                        href="https://github.com/a-tharva" target="_blank"
-                        style="text-decoration: none; color: white;">Github.link()</a><br>Mail: <a
-                        href="mailto:atharv.bhandvalkar@gmail.com"
-                        style="text-decoration: none;color: white;">Mail.link()</a><br>Loc: India</p>
-
-                <p style="margin-bottom: 0;">I am a versatile CS Engineer having experience working as SDE and
-                    DevOps.<br>
-
-                    I excel in optimizing project organization and client management, streamlining processes, and
-                    delivering innovative software solutions tailored to meet requirements.<br>
-                    Curious and passionate about creating things from ground up and figuring out how they function. I
-                    likewise enjoy exploring multiple programming languages and domains.<br><br>
-
-                    I'm interested in Robotics, IoT, Cyber Security, ML, and Computer Vision.</p>
-            </div>
-
-        </div>
-    </div>
+    <!-- Main content -->
+    <main class="content" id="content">
+      <!-- Content dynamically inserted by JS -->
+    </main>
+  </div>
+  <script src="js/index.js"></script>
 </body>
-
 </html>
