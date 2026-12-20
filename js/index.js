@@ -128,7 +128,7 @@ const sections = {
     <p class="subtitle">Senior DevOps Engineer | SDE · Creating things</p>
 
     <div class="stats">
-        <div><strong>3+ yrs</strong><br>Multi-cloud Experience</div>
+        <div><strong>4+ yrs</strong><br>Multi-cloud Experience</div>
         <div><strong>10+</strong><br>Enterprise/Startup Engagements</div>
         <div><strong>5+</strong><br>Cross-functional Projects/Teams Led</div>
     </div>
@@ -193,19 +193,20 @@ const sections = {
   projects: renderProjects
 };
 
-document.querySelectorAll(".sidebar li[data-section]").forEach(item => {
-  item.addEventListener("click", () => {
-    document.querySelectorAll(".sidebar li").forEach(li => li.classList.remove("active"));
-    item.classList.add("active");
-
-    const section = item.getAttribute("data-section");
-    if (typeof sections[section] === "function") {
-      sections[section]();
-    } else {
-      document.getElementById("content").innerHTML = sections[section] || "<p>Coming soon...</p>";
-    }
+function showSection(section) {
+  if (!sections[section]) section = "home";
+  document.querySelectorAll(".sidebar li[data-section]").forEach(li => {
+    li.classList.toggle("active", li.getAttribute("data-section") === section);
   });
-});
+  if (typeof sections[section] === "function") {
+    sections[section]();
+  } else {
+    document.getElementById("content").innerHTML = sections[section];
+  }
+}
+
+// Hash-based routing: /#about and /#projects are linkable, bookmarkable and keyboard-accessible
+window.addEventListener("hashchange", () => showSection(location.hash.slice(1)));
 
 // Default load
-document.getElementById("content").innerHTML = sections.home;
+showSection(location.hash.slice(1) || "home");
